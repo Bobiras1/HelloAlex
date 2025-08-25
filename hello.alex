@@ -1,0 +1,4 @@
+set total = 0
+set add = lambda x,y: x+y
+total = add(5,7)
+print total
